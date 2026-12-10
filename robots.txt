@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://portalfluctuate9.github.io/fooocus-simplified-local-image-generator-for-windows/sitemap.xml
